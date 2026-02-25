@@ -224,8 +224,6 @@ Contributions are welcome! See our [contributing guidelines](CONTRIBUTING.md) fo
 This project is licensed under the GNU General Public License v3.0 - see the [LICENSE](LICENSE) file for details.
 
 ## 🔗 Links
-
-- [Discord Community](https://discord.com/invite/PPTyhTAb6r)
 - [Bug Reports](https://github.com/Redline-Team/RPM/issues)
 
 ---
