@@ -11,7 +11,7 @@ namespace Redline.Editor
 {
     public class RedlineSettings : EditorWindow {
         private const string Url = "https://github.com/Redline-Team/RPM/";
-        private const string Url1 = "https://arch-linux.pro/";
+        private const string Url1 = "https://trigon.technology/";
 
         public const string ProjectConfigPath = "Packages/dev.redline-team.rpm/Configs/";
         private const string ProjectDownloadPath = "Packages/dev.redline-team.rpm/Resources/";
@@ -137,7 +137,7 @@ namespace Redline.Editor
             GUILayout.EndHorizontal();
 
             GUILayout.BeginHorizontal();
-            if (GUILayout.Button("arch-linux.pro")) {
+            if (GUILayout.Button("trigon.technology")) {
                 Application.OpenURL(Url1);
             }
             GUILayout.EndHorizontal();

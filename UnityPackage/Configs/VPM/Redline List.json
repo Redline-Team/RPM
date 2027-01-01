@@ -1,7 +1,7 @@
 {
   "Name": "Redline List",
-  "Author": "AromaXR@arch-linux.pro",
-  "Url": "https://rlist.arch-linux.pro/index.json",
+  "Author": "AromaXR@trigon.technology",
+  "Url": "https://rpm.trigon.technology/index.json",
   "Id": "dev.redline-team.redlinelist",
   "Packages": {
     "dev.redline-team.rpm": {

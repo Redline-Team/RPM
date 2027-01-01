@@ -73,7 +73,7 @@ We have attempted to automate this process but cannot guarantee it will work in 
 
 ### A proper in-engine alternative to the VRChat Creator Companion and ALCOM
 
-[![Website](https://img.shields.io/website?down_color=red&down_message=Offline&label=arch-linux.pro&style=for-the-badge&up_color=cyan&up_message=Online&url=https%3A%2F%2Farch-linux.pro)](https://arch-linux.pro)
+[![Website](https://img.shields.io/website?down_color=red&down_message=Offline&label=trigon.technology&style=for-the-badge&up_color=cyan&up_message=Online&url=https%3A%2F%2Ftrigon.technology)](https://trigon.technology)
 [![License](https://img.shields.io/badge/License-GPL--3.0-blue.svg?style=for-the-badge)](LICENSE)
 [![Patreon](https://img.shields.io/badge/Patreon-Support-pink?style=for-the-badge)](https://www.patreon.com/NihonFemStyle)
 [![Rider](https://img.shields.io/badge/Developed%20with-Rider-DD1265?style=for-the-badge&logo=rider&logoColor=white)](https://www.jetbrains.com/rider/)
@@ -168,7 +168,7 @@ Redline Package Manager (RPM) is a powerful Unity editor extension designed to s
 ### VRChat Creator Companion / ALCOM
 
 Add our repository to VCC or ALCOM using this URL:
-- `https://rlist.arch-linux.pro/index.json`
+- `https://rpm.trigon.technology/index.json`
 
 ### Automatic Builds
 
@@ -213,9 +213,9 @@ Contributions are welcome! See our [contributing guidelines](CONTRIBUTING.md) fo
 
 <div align="center">
 
-| Arch-Linux.Pro | Redline API |
+| trigon.technology | Redline API |
 |---------|---------|
-| [![Arch-Linux.Pro](https://uptime.betterstack.com/status-badges/v3/monitor/1psjj.svg)](https://status.arch-linux.pro) | [![Redline API](https://uptime.betterstack.com/status-badges/v3/monitor/1jo77.svg)](https://status.arch-linux.pro) |
+| [![trigon.technology](https://uptime.betterstack.com/status-badges/v3/monitor/1psjj.svg)](https://status.trigon.technology) | [![Redline API](https://uptime.betterstack.com/status-badges/v3/monitor/1jo77.svg)](https://status.trigon.technology) |
 
 </div>
 

@@ -5,8 +5,8 @@ namespace Redline.Editor {
     [InitializeOnLoad]
     public class RedlineInfo : EditorWindow {
         private const string Url = "https://github.com/Redline-Team";
-        private const string Url1 = "https://arch-linux.pro/";
-        private const string Link1 = "https://status.arch-linux.pro";
+        private const string Url1 = "https://trigon.technology/";
+        private const string Link1 = "https://status.trigon.technology";
         private static Vector2 _changeLogScroll;
         private static Vector2 _targetScroll;
         private static GUIStyle _toolkitHeader;
@@ -69,7 +69,7 @@ namespace Redline.Editor {
 
             // Displaying URLs
             DisplayLinkButton("Redline Package Manager", Url);
-            DisplayLinkButton("Arch-Linux.Pro", Url1);
+            DisplayLinkButton("trigon.technology", Url1);
             DisplayLinkButton("Status", Link1);
 
             GUILayout.Space(4);

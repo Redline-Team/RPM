@@ -124,7 +124,7 @@ namespace Redline.Editor.DiscordRPC {
       Presence.Button1Label = "Github Repo";
       Presence.Button1Url = "https://github.com/Redline-Team/RPM";
       Presence.Button2Label = "Website";
-      Presence.Button2Url = "https://redline.arch-linux.pro";
+      Presence.Button2Url = "https://redline.trigon.technology";
       
       DiscordRpc.UpdatePresence(Presence);
     }

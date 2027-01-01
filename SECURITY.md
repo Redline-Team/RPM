@@ -21,7 +21,7 @@ The Redline Team takes security vulnerabilities seriously. We appreciate your ef
 
 Instead, please report security vulnerabilities by emailing us directly at:
 
-**[security@arch-linux.pro]**
+**[security@trigon.technology]**
 
 Include the following information in your report:
 
@@ -111,8 +111,8 @@ We recognize and thank the following researchers for responsibly disclosing vuln
 ## Contact
 
 For general security questions or concerns, please contact:
-- **Security Team**: [security@arch-linux.pro]
-- **General Contact**: [contact@arch-linux.pro]
+- **Security Team**: [security@trigon.technology]
+- **General Contact**: [contact@trigon.technology]
 
 ---
 
